@@ -815,32 +815,65 @@ html[dir="rtl"] .whatsapp-btn {
 }
 
 /* =========================================
-   MEDIA QUERIES
+   ADVANCED RESPONSIVE MEDIA QUERIES
    ========================================= */
 
-@media (max-width: 1024px) {
-  .hero-title { font-size: 3rem; }
-  .portfolio-grid { grid-template-columns: 1fr; }
-  .process-timeline { grid-template-columns: repeat(3, 1fr); }
+/* Laptops and smaller desktops */
+@media (max-width: 1200px) {
+  .container { padding: 0 1.5rem; }
 }
 
+/* Tablets Landscape */
+@media (max-width: 1024px) {
+  .hero-title { font-size: 3rem; }
+  .hero-container { gap: 2rem; }
+  .portfolio-grid { grid-template-columns: 1fr; }
+  .process-timeline { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .section-padding { padding: 6rem 0; }
+}
+
+/* Tablets Portrait & Large Smartphones (iOS/Android) */
 @media (max-width: 768px) {
   .nav-links { display: none; }
   .menu-toggle { display: block; }
   
+  .hero { padding-top: 8rem; padding-bottom: 4rem; }
   .hero-container { flex-direction: column; text-align: center; }
-  .hero-content { align-items: center; display: flex; flex-direction: column; }
-  .hero-buttons { justify-content: center; }
+  .hero-content { align-items: center; display: flex; flex-direction: column; max-width: 100%; }
+  .hero-buttons { justify-content: center; width: 100%; }
   .hero-visual { display: none; }
   
   .process-timeline { grid-template-columns: 1fr; }
   .why-list { grid-template-columns: 1fr; }
   
   .section-title { font-size: 2rem; }
+  .section-padding { padding: 5rem 0; }
+  
+  .tech-grid { gap: 1rem; }
+  .tech-item { font-size: 1rem; padding: 0.5rem 1rem; }
+  
+  .whatsapp-btn { width: 50px; height: 50px; font-size: 1.5rem; bottom: 1.5rem; right: 1.5rem; }
+  html[dir="rtl"] .whatsapp-btn { left: 1.5rem; right: auto; }
 }
 
+/* Small Smartphones (iOS/Android) */
 @media (max-width: 480px) {
-  .hero-title { font-size: 2.25rem; }
-  .hero-buttons { flex-direction: column; width: 100%; }
-  .btn { width: 100%; }
+  .hero-title { font-size: 2rem; }
+  .hero-subtitle { font-size: 1rem; }
+  .hero-buttons { flex-direction: column; width: 100%; gap: 1rem; }
+  .btn { width: 100%; padding: 0.75rem 1.5rem; }
+  
+  .section-title { font-size: 1.75rem; }
+  .section-padding { padding: 4rem 0; }
+  
+  .footer-container { gap: 1.5rem; }
+  .footer-social { gap: 1rem; }
+  
+  .tech-item { width: 100%; justify-content: center; }
+}
+
+/* Very Small Devices */
+@media (max-width: 360px) {
+  .hero-title { font-size: 1.75rem; }
+  .logo-text { font-size: 1.25rem; }
 }
