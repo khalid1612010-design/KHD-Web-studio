@@ -5,7 +5,7 @@
 // 1. Dictionaries for Localization (AR/EN)
 const translations = {
     en: {
-        page_title: "KHD Web studio | Modern Web Development Studio",
+        page_title: "KHALED MOHAMED | Modern Web Development Studio",
         nav_services: "Services",
         nav_portfolio: "Portfolio",
         nav_process: "Process",
@@ -46,7 +46,7 @@ const translations = {
         step_4_desc: "Rigorous cross-browser testing and performance optimization.",
         step_5_title: "Final Delivery",
         step_5_desc: "Deploying the project and handing over the final product to you.",
-        why_title: "Why Choose KHD Web studio?",
+        why_title: "Why Choose KHALED MOHAMED?",
         why_desc: "I am committed to delivering excellence. Every line of code is written with purpose, and every design decision is made to maximize user engagement and business growth.",
         why_1: "Ultra-fast loading speeds",
         why_2: "Modern, premium aesthetics",
@@ -56,7 +56,7 @@ const translations = {
         footer_rights: "All Rights Reserved."
     },
     ar: {
-        page_title: "KHD Web studio | استوديو تطوير مواقع حديث",
+        page_title: "KHALED MOHAMED | استوديو تطوير مواقع حديث",
         nav_services: "الخدمات",
         nav_portfolio: "أعمالي",
         nav_process: "خطوات العمل",
@@ -97,7 +97,7 @@ const translations = {
         step_4_desc: "اختبار شامل على مختلف المتصفحات وتحسين الأداء.",
         step_5_title: "التسليم النهائي",
         step_5_desc: "إطلاق المشروع وتسليم المنتج النهائي إليك.",
-        why_title: "لماذا تختار KHD Web studio؟",
+        why_title: "لماذا تختار KHALED MOHAMED؟",
         why_desc: "أنا ملتزم بتقديم التميز. كل سطر من الكود مكتوب بهدف، وكل قرار تصميم يُتخذ لزيادة تفاعل المستخدمين ونمو الأعمال.",
         why_1: "سرعات تحميل فائقة",
         why_2: "جماليات حديثة وعالية الجودة",

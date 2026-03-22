@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /images/private/
 
-Sitemap: https://khd-web-studio.com/sitemap.xml
+Sitemap: https://khaledmohamed.com/sitemap.xml
